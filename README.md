@@ -9,3 +9,6 @@
   <a href="https://aistudio.google.com/apps">Start building</a>
 
 </div>
+{
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}
